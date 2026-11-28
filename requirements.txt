@@ -1,0 +1,4 @@
+pillow
+pymysql
+ttkthemes
+pandas
